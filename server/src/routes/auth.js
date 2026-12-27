@@ -48,7 +48,7 @@ function safeRedirect(input) {
 }
 
 function clientUrl() {
-  return process.env.CLIENT_URL || 'https://orbit-arena-b3y3.onrender.com';
+  return process.env.CLIENT_URL || 'https://orbit-arena-b3y3.onrender.com/api/auth/google/callback';
 }
 
 function redirectOAuthError(res, code) {

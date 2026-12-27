@@ -18,6 +18,7 @@ import { DICTIONARY_SIZE } from './games/wordList.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const app = express();
+app.set('trust proxy', 1);
 app.use(express.json());
 app.use(cookieParser());
 
@@ -48,8 +49,8 @@ const server = http.createServer(app);
 attachRealtime(server);
 
 const PORT = process.env.PORT || 4000;
-server.listen(PORT, () => {
-  console.log(`API + realtime listening on http://localhost:${PORT}`);
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`API + realtime listening on http://0.0.0.0:${PORT}`);
   console.log(
     `Games registered: ${listGames().map((g) => g.name).join(', ')}`
   );

@@ -1,6 +1,5 @@
 import { Router } from 'express';
 import { q, userFromToken, publicUser } from '../auth.js';
-import profileRoutes from './routes/profile.js';
 
 const router = Router();
 const COOKIE = 'gp_session';

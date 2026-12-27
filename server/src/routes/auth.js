@@ -48,7 +48,7 @@ function safeRedirect(input) {
 }
 
 function clientUrl() {
-  return process.env.CLIENT_URL || 'http://localhost:5173';
+  return process.env.CLIENT_URL || 'https://orbit-arena-b3y3.onrender.com';
 }
 
 function redirectOAuthError(res, code) {

@@ -1,0 +1,15 @@
+# Custom dictionary overrides for Word Grid.
+#
+#   word      → added to the dictionary (if not already present)
+#   -word     → removed from the dictionary
+#
+# Lines starting with # are comments. Words must be 2–15 letters, a–z only.
+# The base dictionary comes from dictionary.txt (ENABLE1); this file is for
+# newer slang, brand-safe additions, or blocking specific entries later.
+#
+# Examples (uncomment to use):
+#
+#   yeet
+#   rizz
+#   -aa
+#   -ae

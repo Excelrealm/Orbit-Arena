@@ -1,16 +1,14 @@
 # deps
 node_modules/
-**/node_modules/
 
 # env & secrets
 .env
 .env.*
 !.env.example
 
-# runtime data — SQLite db, WAL/SHM, uploads
-server/data/
-data/
-uploads/
+# runtime data — SQLite db, WAL/SHM only
+/data/
+/server/data/
 *.db
 *.db-wal
 *.db-shm

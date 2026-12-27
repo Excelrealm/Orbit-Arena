@@ -1,0 +1,27 @@
+# deps
+node_modules/
+**/node_modules/
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# runtime data — SQLite db, WAL/SHM, uploads
+server/data/
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# build output (rebuilt on the host)
+client/dist/
+dist/
+
+# logs / OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
